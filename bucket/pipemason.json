@@ -1,12 +1,12 @@
 {
-  "version": "0.7.210",
+  "version": "0.7.211",
   "description": "Local runner for the pipemason development pipeline",
   "homepage": "https://pipemason.com",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.210/pipemason-windows-x64.exe#/pipemason.exe",
-      "hash": "86544b353239bd39429400e713b800fdddfffe0ac624ed31d872e40cf21dea61"
+      "url": "https://github.com/CrashBytes/pipemason-binaries/releases/download/v0.7.211/pipemason-windows-x64.exe#/pipemason.exe",
+      "hash": "9ae3f241103799fb2be6e1524a0751f5ba2fa9b88f526bb68fcca28b48569bd7"
     }
   },
   "bin": "pipemason.exe",
